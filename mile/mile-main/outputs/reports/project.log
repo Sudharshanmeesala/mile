@@ -1,0 +1,180 @@
+2026-06-15 21:39:41,107 - Main - INFO - Starting Attendance Certification System
+2026-06-15 21:39:41,107 - src.data_loader - INFO - Found 40 session files.
+2026-06-15 21:39:43,756 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-15 21:39:43,829 - Main - ERROR - An unexpected error occurred: No module named 'openpyxl'
+Traceback (most recent call last):
+  File "c:\Users\dell\Desktop\mile\mile-main\mile-main\main.py", line 49, in main
+    final_df.to_excel("outputs/excel/attendance_matrix.xlsx", index=False)
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\core\generic.py", line 2439, in to_excel
+    formatter.write(
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+             ^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\io\excel\_openpyxl.py", line 57, in __init__
+    from openpyxl.workbook import Workbook
+ModuleNotFoundError: No module named 'openpyxl'
+2026-06-15 21:40:56,458 - Main - INFO - Starting Attendance Certification System
+2026-06-15 21:40:56,458 - src.data_loader - INFO - Found 40 session files.
+2026-06-15 21:40:58,920 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-15 21:40:59,004 - Main - ERROR - An unexpected error occurred: No module named 'openpyxl'
+Traceback (most recent call last):
+  File "C:\Users\dell\Desktop\mile\mile-main\mile-main\main.py", line 49, in main
+    final_df.to_excel("outputs/excel/attendance_matrix.xlsx", index=False)
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\core\generic.py", line 2439, in to_excel
+    formatter.write(
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+             ^^^^^^^^^^^^
+  File "C:\Users\dell\AppData\Roaming\Python\Python311\site-packages\pandas\io\excel\_openpyxl.py", line 57, in __init__
+    from openpyxl.workbook import Workbook
+ModuleNotFoundError: No module named 'openpyxl'
+2026-06-15 21:42:17,619 - Main - INFO - Starting Attendance Certification System
+2026-06-15 21:42:17,622 - src.data_loader - INFO - Found 40 session files.
+2026-06-15 21:42:20,073 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-15 21:42:23,619 - src.eda - INFO - EDA statistics generated.
+2026-06-15 21:42:23,688 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-15 21:42:28,402 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-15 21:42:28,443 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-15 21:42:28,449 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-15 21:42:29,418 - src.machine_learning - INFO - Model: Random Forest
+2026-06-15 21:42:29,420 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-15 21:42:30,605 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-15 21:42:30,610 - Main - INFO - Project execution completed successfully.
+2026-06-15 21:44:31,312 - Main - INFO - Starting Attendance Certification System
+2026-06-15 21:44:31,314 - src.data_loader - INFO - Found 40 session files.
+2026-06-15 21:44:33,642 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-15 21:44:36,234 - src.eda - INFO - EDA statistics generated.
+2026-06-15 21:44:36,270 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-15 21:44:40,492 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-15 21:44:40,552 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-15 21:44:40,557 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-15 21:44:41,232 - src.machine_learning - INFO - Model: Random Forest
+2026-06-15 21:44:41,233 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-15 21:44:41,865 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-15 21:44:41,868 - Main - INFO - Project execution completed successfully.
+2026-06-15 21:47:49,415 - Main - INFO - Starting Attendance Certification System
+2026-06-15 21:47:49,415 - src.data_loader - INFO - Found 40 session files.
+2026-06-15 21:47:51,194 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-15 21:47:53,851 - src.eda - INFO - EDA statistics generated.
+2026-06-15 21:47:53,914 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-15 21:47:57,364 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-15 21:47:57,419 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-15 21:47:57,420 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-15 21:47:57,930 - src.machine_learning - INFO - Model: Random Forest
+2026-06-15 21:47:57,930 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-15 21:47:58,575 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-15 21:47:58,576 - Main - INFO - Project execution completed successfully.
+2026-06-18 19:49:55,784 - Main - INFO - Starting Attendance Certification System
+2026-06-18 19:49:55,794 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 19:50:02,861 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 19:50:08,696 - src.eda - INFO - EDA statistics generated.
+2026-06-18 19:50:08,791 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 19:50:16,622 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 19:50:16,894 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 19:50:16,894 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 19:50:18,601 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 19:50:18,601 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 19:50:20,302 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 19:50:20,330 - Main - INFO - Project execution completed successfully.
+2026-06-18 19:53:32,269 - Main - INFO - Starting Attendance Certification System
+2026-06-18 19:53:32,269 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 19:53:34,131 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 19:53:36,451 - src.eda - INFO - EDA statistics generated.
+2026-06-18 19:53:36,542 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 19:53:40,506 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 19:53:40,592 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 19:53:40,592 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 19:53:41,150 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 19:53:41,150 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 19:53:41,903 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 19:53:41,909 - Main - INFO - Project execution completed successfully.
+2026-06-18 19:53:59,281 - Main - INFO - Starting Attendance Certification System
+2026-06-18 19:53:59,291 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 19:54:03,742 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 19:54:08,734 - src.eda - INFO - EDA statistics generated.
+2026-06-18 19:54:08,843 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 19:54:15,176 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 19:54:15,339 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 19:54:15,339 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 19:54:16,651 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 19:54:16,651 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 19:54:18,029 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 19:54:18,034 - Main - INFO - Project execution completed successfully.
+2026-06-18 19:55:38,253 - Main - INFO - Starting Attendance Certification System
+2026-06-18 19:55:38,259 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 19:55:40,518 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 19:55:43,115 - src.eda - INFO - EDA statistics generated.
+2026-06-18 19:55:43,182 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 19:55:46,409 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 19:55:46,467 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 19:55:46,467 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 19:55:46,995 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 19:55:46,995 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 19:55:47,814 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 19:55:47,820 - Main - INFO - Project execution completed successfully.
+2026-06-18 19:58:02,553 - Main - INFO - Starting Attendance Certification System
+2026-06-18 19:58:02,553 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 19:58:04,372 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 19:58:06,461 - src.eda - INFO - EDA statistics generated.
+2026-06-18 19:58:06,614 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 19:58:09,936 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 19:58:10,024 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 19:58:10,024 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 19:58:10,585 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 19:58:10,585 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 19:58:11,193 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 19:58:11,193 - Main - INFO - Project execution completed successfully.
+2026-06-18 20:09:17,900 - Main - INFO - Starting Attendance Certification System
+2026-06-18 20:09:17,912 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 20:09:19,892 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 20:09:21,896 - src.eda - INFO - EDA statistics generated.
+2026-06-18 20:09:21,956 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 20:09:25,097 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 20:09:25,203 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 20:09:25,203 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 20:09:25,695 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 20:09:25,695 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 20:09:26,308 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 20:09:26,314 - Main - INFO - Project execution completed successfully.
+2026-06-18 20:10:09,018 - Main - INFO - Starting Attendance Certification System
+2026-06-18 20:10:09,019 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 20:10:11,216 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 20:10:13,545 - src.eda - INFO - EDA statistics generated.
+2026-06-18 20:10:13,619 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 20:10:17,172 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 20:10:17,253 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 20:10:17,253 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 20:10:17,950 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 20:10:17,950 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 20:10:18,722 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 20:10:18,725 - Main - INFO - Project execution completed successfully.
+2026-06-18 20:22:45,578 - Main - INFO - Starting Attendance Certification System
+2026-06-18 20:22:45,578 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 20:22:47,743 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 20:22:50,601 - src.eda - INFO - EDA statistics generated.
+2026-06-18 20:22:50,660 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 20:22:53,887 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 20:22:54,021 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 20:22:54,022 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 20:22:54,600 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 20:22:54,600 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 20:22:55,180 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 20:22:55,180 - Main - INFO - Project execution completed successfully.
+2026-06-18 20:23:29,339 - Main - INFO - Starting Attendance Certification System
+2026-06-18 20:23:29,339 - src.data_loader - INFO - Found 40 session files.
+2026-06-18 20:23:31,592 - src.attendance_builder - INFO - Total unique students found: 786
+2026-06-18 20:23:34,189 - src.eda - INFO - EDA statistics generated.
+2026-06-18 20:23:34,253 - src.eda - INFO - Summary stats saved to outputs/excel/project_summary.xlsx
+2026-06-18 20:23:39,008 - src.visualization - INFO - All plots generated and saved to outputs/plots
+2026-06-18 20:23:39,157 - src.machine_learning - INFO - Model: Decision Tree
+2026-06-18 20:23:39,157 - src.machine_learning - INFO - Accuracy: 0.9177
+2026-06-18 20:23:40,642 - src.machine_learning - INFO - Model: Random Forest
+2026-06-18 20:23:40,642 - src.machine_learning - INFO - Accuracy: 0.9747
+2026-06-18 20:23:42,243 - src.machine_learning - INFO - Model comparison saved to outputs/excel/model_comparison.xlsx
+2026-06-18 20:23:42,252 - Main - INFO - Project execution completed successfully.
